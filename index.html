@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#8e2029">
   <meta name="description" content="Lascia una recensione a La Casetta delle Frittelle.">
   <title>La Casetta delle Frittelle – Recensioni</title>
-  <link rel="stylesheet" href="/styles.css">
-  <script src="/app.js" defer></script>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
 </head>
 <body>
   <div class="snow" aria-hidden="true">❄ ✦ ❄ ✧ ❄ ✦ ❄</div>
@@ -19,7 +19,6 @@
       <p class="tagline">Un piccolo dolce ricordo del Natale.</p>
       <div class="garland">✦ ❄ ✦ ❄ ✦ ❄ ✦</div>
     </header>
-
     <section class="panel review-form">
       <h2>Com'è stata la tua esperienza?</h2>
       <p class="muted">La tua opinione è importante: ci aiuta a migliorare!</p>
@@ -35,37 +34,24 @@
           </div>
           <input type="hidden" id="rating" name="rating" value="">
         </fieldset>
-
         <label for="comment">Raccontaci la tua esperienza</label>
         <textarea id="comment" name="comment" minlength="8" maxlength="1000" required placeholder="Le frittelle erano buone? Com'è stato il servizio?"></textarea>
-
         <label for="display_name">Nome <span class="muted">(facoltativo)</span></label>
         <input id="display_name" name="display_name" maxlength="60" placeholder="Come vuoi apparire">
-
-        <div class="hp" aria-hidden="true">
-          <label for="website">Lascia vuoto</label>
-          <input id="website" name="website" tabindex="-1" autocomplete="off">
-        </div>
-
-        <label class="consent"><input id="consent" type="checkbox" required> Acconsento alla pubblicazione del commento e del nome scelto (se inserito), dopo la moderazione. Ho letto l'informativa privacy.</label>
-        <p class="privacy">Non inserire dati personali o informazioni sensibili. Prima della pubblicazione online, il titolare dovrà aggiungere un'informativa privacy completa e accessibile.</p>
+        <div class="hp" aria-hidden="true"><label for="website">Lascia vuoto</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <label class="consent"><input id="consent" type="checkbox" required> Acconsento alla pubblicazione immediata del commento e del nome scelto (se inserito). Ho letto l'informativa privacy.</label>
+        <p class="privacy">Non inserire dati personali o informazioni sensibili. Prima di raccogliere recensioni reali, pubblica e collega un'informativa privacy completa con i dati del titolare e i tempi di conservazione.</p>
         <button class="primary" type="submit" id="submitBtn">Invia la recensione</button>
         <p id="formMessage" class="message" role="status" aria-live="polite"></p>
       </form>
     </section>
-
     <section class="panel published">
-      <div class="published-head">
-        <div>
-          <h2>Le vostre recensioni</h2>
-          <p class="muted">Le parole di chi è passato a trovarci.</p>
-        </div>
+      <div class="published-head"><div><h2>Le vostre recensioni</h2><p class="muted">Le parole di chi è passato a trovarci.</p></div>
         <div class="average"><strong id="average">–</strong><span>★</span><small id="count">0 recensioni</small></div>
       </div>
       <div id="reviews" class="reviews-list"><p class="muted">Caricamento recensioni…</p></div>
     </section>
-
-    <footer>Grazie per aver scelto <strong>La Casetta delle Frittelle</strong> ❤️<br><a href="/admin">Area riservata</a></footer>
+    <footer>Grazie per aver scelto <strong>La Casetta delle Frittelle</strong> ❤️</footer>
   </main>
 </body>
 </html>
