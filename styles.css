@@ -1,10 +1,11 @@
+
 :root {
-  color-scheme: light;
-  --red: #842b32;
-  --gold: #bd9145;
-  --ink: #392a25;
-  --panel: #fffaf1;
-  --muted: #81736a;
+  color-scheme: dark;
+  --red: #a62935;
+  --gold: #e8bd65;
+  --ink: #f8ead3;
+  --panel: #292027;
+  --muted: #d0bdb0;
 }
 
 * {
@@ -15,18 +16,19 @@ body {
   margin: 0;
   min-height: 100vh;
   background:
-    radial-gradient(circle at top, #fff5df 0, transparent 55%),
-    #eee3d2;
+    radial-gradient(ellipse at top, #673039 0, transparent 55%),
+    linear-gradient(145deg, #24171c, #351b22 55%, #17251f);
   color: var(--ink);
   font-family: Georgia, "Times New Roman", serif;
 }
 
 .snow {
-  padding: 18px 8px;
+  padding: 22px 8px;
   text-align: center;
   color: var(--gold);
-  letter-spacing: 9px;
-  font-size: 1.2rem;
+  letter-spacing: 12px;
+  font-size: 1.3rem;
+  text-shadow: 0 0 12px #f5ca70;
 }
 
 .wrap {
@@ -36,54 +38,56 @@ body {
 
 .hero {
   text-align: center;
-  padding: 42px 16px 36px;
+  padding: 38px 12px 35px;
+  position: relative;
 }
 
 .eyebrow {
   font: 700 .8rem Arial, sans-serif;
   letter-spacing: 4px;
-  color: var(--red);
+  color: var(--gold);
 }
 
 .logo {
-  font-size: 4rem;
-  margin: 20px 0 8px;
+  font-size: 4.5rem;
+  margin: 18px 0 8px;
+  filter: drop-shadow(0 5px 12px #0008);
 }
 
 h1 {
-  font-size: clamp(2.7rem, 9vw, 4.5rem);
+  font-size: clamp(2.6rem, 9vw, 4.5rem);
   line-height: 1;
   margin: 8px 0 18px;
-  color: var(--red);
-  text-shadow: 0 2px 0 #fff;
+  color: #ffe7b7;
+  text-shadow: 0 3px 15px #0008;
 }
 
 .tagline {
   font-style: italic;
-  color: #756052;
+  color: #f0d4b0;
   font-size: 1.2rem;
 }
 
 .garland {
   color: var(--gold);
-  letter-spacing: 10px;
-  margin-top: 26px;
-  font-size: 1.2rem;
+  letter-spacing: 12px;
+  margin-top: 25px;
+  text-shadow: 0 0 12px #e8bd6570;
 }
 
 .panel {
-  background: var(--panel);
-  border: 1px solid #dfc9a8;
+  background: linear-gradient(145deg, #34252b, #261d23);
+  border: 1px solid #8a603d;
   border-radius: 22px;
-  padding: 28px;
+  padding: 27px;
   margin: 22px 0;
-  box-shadow: 0 12px 32px rgba(75, 48, 30, .10);
+  box-shadow: 0 14px 38px #0006;
 }
 
 h2 {
-  font-size: 1.8rem;
-  margin: 0 0 12px;
-  color: var(--red);
+  font-size: 1.7rem;
+  margin: 0 0 10px;
+  color: #f4d18b;
 }
 
 .muted {
@@ -93,7 +97,7 @@ h2 {
 form {
   display: grid;
   gap: 14px;
-  margin-top: 24px;
+  margin-top: 22px;
 }
 
 fieldset {
@@ -106,12 +110,13 @@ legend,
 label {
   font-weight: 700;
   margin-bottom: 5px;
+  color: #f4e5d2;
 }
 
 .stars {
   display: flex;
   gap: 9px;
-  margin: 14px 0;
+  margin: 13px 0;
   position: relative;
   z-index: 10;
 }
@@ -120,9 +125,9 @@ label {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid #e3d4bd;
-  background: #f4eadb;
-  color: #c7b9a4;
+  border: 1px solid #76553b;
+  background: #49343a;
+  color: #93806c;
   font-size: 2rem;
   border-radius: 12px;
   width: 50px;
@@ -136,35 +141,35 @@ label {
 }
 
 .star.active {
-  color: #bd8b26;
-  background: #fff0c8;
-  border-color: #bd9145;
+  color: #ffd36f;
+  background: #614526;
+  border-color: #e8bd65;
 }
 
 .star:focus-visible {
-  outline: 3px solid var(--red);
+  outline: 3px solid var(--gold);
   outline-offset: 3px;
 }
 
 input:not([type=checkbox]),
 textarea {
   width: 100%;
-  border: 1px solid #ddcbb4;
+  border: 1px solid #795c50;
   border-radius: 12px;
-  background: #fffdf8;
-  color: var(--ink);
+  background: #21191e;
+  color: #fff1dc;
   padding: 15px;
   font: inherit;
 }
 
 input:focus,
 textarea:focus {
-  outline: 2px solid #bd9145;
+  outline: 2px solid var(--gold);
   border-color: var(--gold);
 }
 
 textarea {
-  min-height: 130px;
+  min-height: 125px;
   resize: vertical;
 }
 
@@ -173,7 +178,7 @@ textarea {
   align-items: flex-start;
   gap: 10px;
   font: .94rem/1.5 Arial, sans-serif;
-  color: #5d5048;
+  color: #e1d0c2;
 }
 
 .consent input {
@@ -182,26 +187,26 @@ textarea {
 
 .privacy {
   font: .82rem/1.5 Arial, sans-serif;
-  color: #81736a;
+  color: #c7b3a7;
   margin: 0;
 }
 
 .primary {
-  background: linear-gradient(135deg, #a63c43, #76232c);
-  border: 0;
+  background: linear-gradient(135deg, #bd4148, #80232d);
+  border: 1px solid #e1a35c;
   border-radius: 13px;
   padding: 17px;
-  color: white;
+  color: #fff4df;
   font-weight: 700;
   font-size: 1.08rem;
   cursor: pointer;
-  box-shadow: 0 5px 14px #842b3230;
+  box-shadow: 0 5px 18px #0005;
   transition: .2s ease;
 }
 
 .primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 18px #842b3240;
+  filter: brightness(1.12);
 }
 
 .primary:disabled {
@@ -211,7 +216,7 @@ textarea {
 .message {
   min-height: 1.2em;
   margin: 0;
-  color: var(--red);
+  color: #f5cf79;
 }
 
 .published-head {
@@ -224,19 +229,19 @@ textarea {
 .average {
   text-align: center;
   min-width: 95px;
-  background: #f6ead5;
-  border: 1px solid #e5d0aa;
+  background: #49332b;
+  border: 1px solid #a47a48;
   border-radius: 15px;
   padding: 12px;
 }
 
 .average strong {
   font: 700 2rem Arial, sans-serif;
-  color: var(--red);
+  color: #f5d18b;
 }
 
 .average span {
-  color: #bd9145;
+  color: #ffd36f;
   font-size: 1.4rem;
 }
 
@@ -246,11 +251,12 @@ textarea {
 }
 
 .review-card {
-  border: 1px solid #eadbc5;
-  background: #fffdf8;
-  border-radius: 14px;
+  border: 1px solid #76513e;
+  background: linear-gradient(135deg, #38272c, #2b2226);
+  border-radius: 15px;
   padding: 18px;
   margin-top: 15px;
+  box-shadow: 0 5px 15px #0003;
 }
 
 .review-card:first-child {
@@ -265,19 +271,19 @@ textarea {
 }
 
 .review-stars {
-  color: #bd9145;
+  color: #ffd36f;
   letter-spacing: 3px;
   font-size: 1.15rem;
 }
 
 .review-date {
   font: .8rem Arial, sans-serif;
-  color: var(--muted);
+  color: #c9b6a8;
 }
 
 .review-author {
   font-weight: 700;
-  color: var(--red);
+  color: #f1c978;
   margin: 10px 0 7px;
 }
 
@@ -286,12 +292,12 @@ textarea {
   overflow-wrap: anywhere;
   line-height: 1.6;
   margin: 0;
-  color: #51443c;
+  color: #f3e4d5;
 }
 
 footer {
   text-align: center;
-  color: #796254;
+  color: #e4c99f;
   padding: 28px 10px;
   font-size: .95rem;
 }
@@ -306,12 +312,12 @@ footer {
 
 @media(max-width: 480px) {
   .panel {
-    padding: 20px;
+    padding: 19px;
     border-radius: 18px;
   }
 
   .hero {
-    padding-top: 30px;
+    padding-top: 28px;
   }
 
   .published-head {
@@ -324,6 +330,6 @@ footer {
   }
 
   h2 {
-    font-size: 1.5rem;
+    font-size: 1.45rem;
   }
 }
