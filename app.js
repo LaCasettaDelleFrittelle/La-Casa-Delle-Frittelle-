@@ -1,6 +1,5 @@
 
-const API_URL = const API_URL = 'https://script.google.com/macros/s/AKfycbzwNbhRufA3Wn8VahUqaY9fVp0yMIAQUI1ZXbI0pcs36weK4tDzqjIoQH1ig--mtpGa/exec';;
-
+const API_URL = https://script.google.com/macros/s/AKfycby9g2eKJ7zJyN4LJgo_HL0Hxdp37C0pZCxtpGbO2eq1id3hl5eRBO5WWpVqw6TYnCGm/exec
 function initReviews() {
   const form = document.getElementById('reviewForm');
   const ratingInput = document.getElementById('rating');
