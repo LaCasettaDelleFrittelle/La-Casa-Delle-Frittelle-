@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8e2029">
+  <meta name="description" content="Lascia una recensione a La Casetta delle Frittelle.">
+  <title>La Casetta delle Frittelle – Recensioni</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="snow" aria-hidden="true">❄ ✦ ❄ ✧ ❄ ✦ ❄</div>
+  <main class="wrap">
+    <header class="hero">
+      <div class="eyebrow">✦ MERCATINI DI NATALE ✦</div>
+      <div class="logo" aria-hidden="true">🎄</div>
+      <h1>La Casetta<br> delle Frittelle</h1>
+      <p class="tagline">Un piccolo dolce ricordo del Natale.</p>
+      <div class="garland">✦ ❄ ✦ ❄ ✦ ❄ ✦</div>
+    </header>
+
+    <section class="panel review-form">
+      <h2>Com'è stata la tua esperienza?</h2>
+      <p class="muted">La tua opinione è importante: ci aiuta a migliorare!</p>
+      <form id="reviewForm">
+        <fieldset class="rating-field">
+          <legend>Seleziona le stelle</legend>
+          <div class="stars" role="radiogroup" aria-label="Valutazione da una a cinque stelle">
+            <button type="button" class="star" data-value="1" aria-label="1 stella">★</button>
+            <button type="button" class="star" data-value="2" aria-label="2 stelle">★</button>
+            <button type="button" class="star" data-value="3" aria-label="3 stelle">★</button>
+            <button type="button" class="star" data-value="4" aria-label="4 stelle">★</button>
+            <button type="button" class="star" data-value="5" aria-label="5 stelle">★</button>
+          </div>
+          <input type="hidden" id="rating" name="rating" value="">
+        </fieldset>
+
+        <label for="comment">Raccontaci la tua esperienza</label>
+        <textarea id="comment" name="comment" minlength="8" maxlength="1000" required placeholder="Le frittelle erano buone? Com'è stato il servizio?"></textarea>
+
+        <label for="display_name">Nome <span class="muted">(facoltativo)</span></label>
+        <input id="display_name" name="display_name" maxlength="60" placeholder="Come vuoi apparire">
+
+        <div class="hp" aria-hidden="true">
+          <label for="website">Lascia vuoto</label>
+          <input id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+
+        <label class="consent"><input id="consent" type="checkbox" required> Acconsento alla pubblicazione del commento e del nome scelto (se inserito), dopo la moderazione. Ho letto l'informativa privacy.</label>
+        <p class="privacy">Non inserire dati personali o informazioni sensibili. Prima della pubblicazione online, il titolare dovrà aggiungere un'informativa privacy completa e accessibile.</p>
+        <button class="primary" type="submit" id="submitBtn">Invia la recensione</button>
+        <p id="formMessage" class="message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="panel published">
+      <div class="published-head">
+        <div>
+          <h2>Le vostre recensioni</h2>
+          <p class="muted">Le parole di chi è passato a trovarci.</p>
+        </div>
+        <div class="average"><strong id="average">–</strong><span>★</span><small id="count">0 recensioni</small></div>
+      </div>
+      <div id="reviews" class="reviews-list"><p class="muted">Caricamento recensioni…</p></div>
+    </section>
+
+    <footer>Grazie per aver scelto <strong>La Casetta delle Frittelle</strong> ❤️<br><a href="/admin">Area riservata</a></footer>
+  </main>
+</body>
+</html>
